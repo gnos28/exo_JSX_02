@@ -1,16 +1,31 @@
-# React + Vite
+# Exercice: Création d'un composant `UserCard` en JSX
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+L'objectif de cet exercice est de créer un composant React simple qui affiche les informations d'un utilisateur.
 
-Currently, two official plugins are available:
+## Instructions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Suivez les étapes ci-dessous directement dans le fichier `src/UserCard.jsx`.
 
-## React Compiler
+### Étape 1 : Déclarer les données de l'utilisateur
+Déclarez une constante `user` et assignez-lui un objet. L'objet doit avoir les propriétés suivantes :
+- `firstName` (chaîne de caractères)
+- `lastName` (chaîne de caractères)
+- `avatar` (chaîne de caractères, une URL vers une image)
+- `isLoggedIn` (booléen)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Étape 2 : Créer le composant
+Créez un composant fonctionnel nommé `UserCard`. Le composant doit retourner du JSX.
 
-## Expanding the ESLint configuration
+### Étape 3 : Afficher le nom complet
+Dans le JSX retourné, affichez le nom complet de l'utilisateur au format "Prénom Nom".
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Étape 4 : Afficher l'avatar
+Affichez l'image de l'utilisateur en utilisant l'URL fournie dans la propriété `avatar` de l'objet `user`.
+
+### Étape 5 : Afficher le statut de connexion
+Affichez un message de statut en fonction de la valeur de `isLoggedIn` :
+- Si `isLoggedIn` est `true`, affichez "En ligne".
+- Sinon, affichez "Hors ligne".
+
+### Étape 6 : Exporter le composant
+Exportez le composant `UserCard` par défaut pour qu'il puisse être utilisé dans d'autres parties de l'application.
