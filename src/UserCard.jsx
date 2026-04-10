@@ -1,4 +1,22 @@
 // src/UserCard.jsx
+import avatarImg from "./assets/avatar.png";
+
+const user = {
+  firstName: "John",
+  lastName: "Doe",
+  avatar: avatarImg,
+  isLoggedIn: true,
+};
+
+const UserCard = () => (
+  <>
+    {user.firstName} {user.lastName}
+    <img src={user.avatar} />
+    {user.isLoggedIn ? "En ligne" : "Hors ligne"}
+  </>
+);
+
+export default UserCard;
 
 // TODO: Étape 1 - Déclarez une constante `user` et assignez-lui un objet.
 // L'objet doit avoir les propriétés suivantes :

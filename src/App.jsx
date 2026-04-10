@@ -1,5 +1,5 @@
 import "./App.css";
-// import UserCard from './UserCard';
+import UserCard from "./UserCard";
 
 function App() {
   return (
@@ -36,7 +36,8 @@ function App() {
             Une fois que vous aurez terminé, vous devriez voir la carte
             utilisateur ci-dessous :
           </p>
-          {/* <UserCard /> */} {/* Décommentez cette ligne une fois que le composant UserCard est prêt */}
+          <UserCard />{" "}
+          {/* Décommentez cette ligne une fois que le composant UserCard est prêt */}
         </section>
       </main>
     </div>
